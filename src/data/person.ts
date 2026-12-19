@@ -20,8 +20,8 @@ export const personJsonLd = {
   url: "https://www.erickvasm.com",
   image: "https://i.ibb.co/WF4wt7n/erickvasm.png",
   sameAs: [
-    "https://github.com/erickvasm",
-    "https://dev.to/erickvasm",
+    "https://github.com/erickvasmu",
+    "https://dev.to/erickvasmu",
     "https://www.linkedin.com/in/erickvasquezmurillo/",
     "https://orcid.org/0000-0002-1414-3315",
   ],

@@ -19,8 +19,8 @@
 
 ## Contact
 
-- [GitHub](https://github.com/erickvasm)
+- [GitHub](https://github.com/erickvasmu)
 - [LinkedIn](https://www.linkedin.com/in/erickvasquezmurillo/)
-- [Dev.to](https://dev.to/erickvasm)
+- [Dev.to](https://dev.to/erickvasmu)
 - [ORCID](https://orcid.org/0000-0002-1414-3315)
 - Email: contact@erickvasm.com
