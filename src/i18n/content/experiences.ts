@@ -11,9 +11,16 @@ export interface Experience {
 export const experiences: Record<Locale, Experience[]> = {
   es: [
     {
+      role: "Senior Software Engineer",
+      company: "Novacomp — Costa Rica",
+      period: "Sep 2026 – Presente",
+      bullets: [],
+      technologies: [],
+    },
+    {
       role: "Backend Engineer",
       company: "Yaipan — Escazú, Costa Rica",
-      period: "Ene 2023 – Presente",
+      period: "Ene 2023 – Sep 2026",
       bullets: [
         "Diseñé y desarrollé microservicios y APIs REST escalables con Java y Spring Boot, aplicando SOLID, patrones de diseño (Factory, Strategy, Repository) y arquitectura hexagonal en un ERP empresarial multi-módulo.",
         "Integré el SDK de Evertec para cobros en datafonos POS y conecté servicios bancarios (BN, BCR) vía REST/SOAP.",
@@ -45,9 +52,16 @@ export const experiences: Record<Locale, Experience[]> = {
   ],
   en: [
     {
+      role: "Senior Software Engineer",
+      company: "Novacomp — Costa Rica",
+      period: "Sep 2026 – Present",
+      bullets: [],
+      technologies: [],
+    },
+    {
       role: "Backend Engineer",
       company: "Yaipan — Escazú, Costa Rica",
-      period: "Jan 2023 – Present",
+      period: "Jan 2023 – Sep 2026",
       bullets: [
         "Designed and built scalable microservices and REST APIs with Java and Spring Boot, applying SOLID principles, design patterns (Factory, Strategy, Repository) and hexagonal architecture in a multi-module enterprise ERP.",
         "Integrated the Evertec SDK for POS terminal payments and connected banking services (BN, BCR) via REST/SOAP.",
