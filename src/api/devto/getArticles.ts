@@ -1,5 +1,5 @@
 import { DEV_API_KEY } from "../../config/config";
-import { DEVArticle, GetArticlesOptions } from "../types/DEVArticle";
+import type { DEVArticle, GetArticlesOptions } from "../types/DEVArticle";
 
 export const getArticles = async (
   options?: GetArticlesOptions,
