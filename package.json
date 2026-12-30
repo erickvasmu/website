@@ -2,7 +2,7 @@
   "name": "astro-landing-page",
   "version": "0.0.1",
   "private": true,
-  "packageManager": "pnpm@10.20.0",
+  "packageManager": "bun@1.4.5",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
@@ -14,16 +14,18 @@
     "generate:assets": "node scripts/generate-assets.mjs"
   },
   "devDependencies": {
-    "@astrojs/sitemap": "^3.7.3",
-    "@astrojs/tailwind": "^6.0.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/micromodal": "^0.3.5",
     "@types/node": "^22.8.1",
-    "astro": "^5.4.1",
-    "astro-icon": "^1.0.2",
+    "astro": "^7.5.4",
+    "astro-icon": "^1.2.0",
     "prettier": "3.1.1",
     "prettier-plugin-astro": "^0.12.3",
     "sharp": "^0.35.3",
-    "tailwindcss-fluid-type": "^2.0.3"
+    "tailwindcss": "^4.3.5",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript7": "npm:typescript@^7.1.2"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",

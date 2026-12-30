@@ -26,8 +26,4 @@ module.exports = {
       },
     },
   },
-  corePlugins: {
-    fontSize: false,
-  },
-  plugins: [require("tailwindcss-fluid-type")],
 };
